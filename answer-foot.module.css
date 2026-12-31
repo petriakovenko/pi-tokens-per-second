@@ -1,0 +1,31 @@
+/* Matches pi.transcript's `.answerTime` typography and muted secondary colour. */
+.meta {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	column-gap: 0.4em;
+	row-gap: 0.15em;
+	min-inline-size: 0;
+}
+
+.dot,
+.speed {
+	font: var(--semantic-typography-ui-tertiary);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	color: color-mix(in oklab, var(--semantic-color-text-secondary) 88%, var(--semantic-color-background-canvas));
+}
+
+.dot {
+	user-select: none;
+}
+
+.speed {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	column-gap: 0.4em;
+	row-gap: 0.15em;
+	-webkit-user-select: text;
+	user-select: text;
+}

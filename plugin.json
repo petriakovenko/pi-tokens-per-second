@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "local.tokens-per-second",
+	"version": "0.3.1",
+	"title": "Tokens per second",
+	"description": "Shows generation speed in tokens per second (t/s) in the footer of every finished assistant message.",
+	"icon": "bolt",
+	"requires": ["pi.transcript", "pi.sessions"]
+}

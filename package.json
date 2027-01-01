@@ -1,6 +1,6 @@
 {
 	"name": "local-tokens-per-second",
-	"version": "0.3.1",
+	"version": "0.4.0",
 	"description": "Shows generation speed in tokens per second (t/s) in the footer of every finished assistant message.",
 	"keywords": [
 		"pi-roam-plugin"

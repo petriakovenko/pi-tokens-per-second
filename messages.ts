@@ -1,13 +1,10 @@
-// The plugin's texts people read: inline speed/timing labels and their hover tooltip.
+// The plugin's texts people read: inline speed label and its hover tooltip.
 
 import { tokensPerSecondPlugin } from "./plugin.ts";
 
 export const messages = tokensPerSecondPlugin.messages({
 	en: {
 		tps: (rate: string) => `${rate} t/s`,
-		decode: (duration: string) => `${duration} decode`,
-		ttft: (duration: string) => `${duration} TTFT`,
-		total: (duration: string) => `${duration} total`,
 		decodeTooltip: (output: string, decode: string, ttft: string, rate: string) =>
 			`${output} output tokens · ${decode} decode · ${ttft} TTFT (${rate} t/s)`,
 		decodeTooltipWithReasoning: (output: string, reasoning: string, decode: string, ttft: string, rate: string) =>
@@ -19,9 +16,6 @@ export const messages = tokensPerSecondPlugin.messages({
 	},
 	de: {
 		tps: (rate: string) => `${rate} t/s`,
-		decode: (duration: string) => `${duration} Generierung`,
-		ttft: (duration: string) => `${duration} TTFT`,
-		total: (duration: string) => `${duration} gesamt`,
 		decodeTooltip: (output: string, decode: string, ttft: string, rate: string) =>
 			`${output} Ausgabe-Tokens · ${decode} Generierung · ${ttft} TTFT (${rate} t/s)`,
 		decodeTooltipWithReasoning: (output: string, reasoning: string, decode: string, ttft: string, rate: string) =>

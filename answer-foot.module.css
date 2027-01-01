@@ -21,11 +21,6 @@
 }
 
 .speed {
-	display: inline-flex;
-	flex-wrap: wrap;
-	align-items: center;
-	column-gap: 0.4em;
-	row-gap: 0.15em;
 	-webkit-user-select: text;
 	user-select: text;
 }

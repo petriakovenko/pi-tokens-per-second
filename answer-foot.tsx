@@ -108,7 +108,7 @@ function useAnswerMetric(
 	return snapshot ?? undefined;
 }
 
-/** Renders `· <rate> t/s · <decode> decode · <ttft> TTFT` inline, with output token details on hover. */
+/** Renders `· <rate> t/s` inline, with output token, decode, and TTFT details on hover. */
 function SpeedBadge({ metric, hasTime }: { readonly metric: AnswerMetric; readonly hasTime: boolean }) {
 	const { t } = useMessages(messages);
 	const narrow = useNarrowViewport();
@@ -143,26 +143,7 @@ function SpeedBadge({ metric, hasTime }: { readonly metric: AnswerMetric; readon
 			data-tokens-per-second={rate}
 			data-ttft-ms={metric.ttftMs}
 		>
-			<span>{t("tps", rate)}</span>
-			{decode !== undefined && ttft !== undefined ? (
-				<>
-					<span aria-hidden="true" className={styles.dot}>
-						·
-					</span>
-					<span>{t("decode", decode)}</span>
-					<span aria-hidden="true" className={styles.dot}>
-						·
-					</span>
-					<span>{t("ttft", ttft)}</span>
-				</>
-			) : (
-				<>
-					<span aria-hidden="true" className={styles.dot}>
-						·
-					</span>
-					<span>{t("total", total)}</span>
-				</>
-			)}
+			{t("tps", rate)}
 		</span>
 	);
 

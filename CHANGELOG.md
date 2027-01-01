@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0]
+
+- Show only generation speed (`<rate> t/s`) inline in the message footer, keeping decode time, TTFT, and output token counts in the hover tooltip.
+
 ## [0.3.1]
 
 - Label fallback total duration explicitly as `<duration> total` inline when decode/TTFT split is unavailable.
